@@ -1,0 +1,227 @@
+"use client";
+
+import React, { useState } from "react";
+import {
+  CheckCircle2,
+  Sparkles,
+  BookOpen,
+  Clock,
+  Globe2,
+  ChevronDown,
+  ChevronUp,
+  ArrowRight,
+} from "lucide-react";
+import { FEATURED_COURSE } from "@/data/siteData";
+import { useLanguage } from "@/context/LanguageContext";
+import { UI_COPY } from "@/data/translations";
+import { Reveal } from "./Reveal";
+
+interface FeaturedCourseSectionProps {
+  onEnroll: (tierName?: string) => void;
+}
+
+export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) {
+  const [showDetails, setShowDetails] = useState(true);
+  const { lang } = useLanguage();
+  const t = UI_COPY[lang].featured;
+
+  return (
+    <section id="courses" className="py-16 sm:py-24 bg-white">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <Reveal className="mx-auto max-w-2xl text-center mb-12">
+          <span
+            className={`inline-flex items-center gap-1.5 rounded-full bg-purple-50 px-3.5 py-1 text-xs font-semibold text-[#8B5CF6] border border-purple-100 ${
+              lang === "bn" ? "font-bn" : ""
+            }`}
+          >
+            <Sparkles className="h-3.5 w-3.5" />
+            {t.eyebrow}
+          </span>
+          <h2
+            className={`mt-3 text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl ${
+              lang === "bn" ? "font-bn" : ""
+            }`}
+          >
+            {t.title}
+          </h2>
+          <p className={`mt-3 text-base text-slate-600 ${lang === "bn" ? "font-bn" : ""}`}>
+            {t.subtitle}
+          </p>
+        </Reveal>
+
+        {/* Featured Course Card */}
+        <Reveal delayMs={100}>
+          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl shadow-slate-900/5">
+            <div className="grid lg:grid-cols-12">
+              {/* Left Overview */}
+              <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between bg-gradient-to-br from-[#111827] via-[#111827] to-[#1e1b4b] text-white">
+                <div>
+                  <span className="inline-block rounded-full bg-[#8B5CF6]/20 border border-[#8B5CF6]/40 px-3 py-1 text-xs font-semibold text-[#38BDF8]">
+                    {FEATURED_COURSE.badge}
+                  </span>
+                  <h3 className="mt-4 text-2xl font-bold sm:text-3xl lg:text-4xl">
+                    {t.courseTitle}
+                  </h3>
+                  <p className="mt-2 text-sm font-semibold text-[#38BDF8] sm:text-base">
+                    {t.courseSubtitle}
+                  </p>
+                  <p
+                    className={`mt-4 text-sm leading-relaxed text-slate-300 sm:text-base ${
+                      lang === "bn" ? "font-bn" : ""
+                    }`}
+                  >
+                    {t.courseDesc}
+                  </p>
+
+                  <div
+                    className={`mt-6 flex flex-wrap gap-3 text-xs font-medium text-slate-200 ${
+                      lang === "bn" ? "font-bn" : ""
+                    }`}
+                  >
+                    <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
+                      <Clock className="h-3.5 w-3.5 text-[#38BDF8]" />
+                      {t.duration}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
+                      <Globe2 className="h-3.5 w-3.5 text-[#8B5CF6]" />
+                      {t.language}
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
+                      <BookOpen className="h-3.5 w-3.5 text-[#38BDF8]" />
+                      {t.level}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="mt-8 flex flex-wrap items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setShowDetails((prev) => !prev)}
+                    className={`inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#111827] transition-all duration-200 hover:bg-slate-100 active:scale-95 cursor-pointer ${
+                      lang === "bn" ? "font-bn" : ""
+                    }`}
+                  >
+                    {t.viewDetails}
+                    {showDetails ? (
+                      <ChevronUp className="h-4 w-4 text-[#8B5CF6]" />
+                    ) : (
+                      <ChevronDown className="h-4 w-4 text-[#8B5CF6]" />
+                    )}
+                  </button>
+                  <a
+                    href="#pricing"
+                    className={`inline-flex items-center gap-2 rounded-xl bg-[#8B5CF6] px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#7C3AED] active:scale-95 ${
+                      lang === "bn" ? "font-bn" : ""
+                    }`}
+                  >
+                    {t.seePricing}
+                    <ArrowRight className="h-4 w-4" />
+                  </a>
+                </div>
+              </div>
+
+              {/* Right Features Grid */}
+              <div className="lg:col-span-5 p-6 sm:p-10 bg-slate-50/70">
+                <h4
+                  className={`text-sm font-bold uppercase tracking-wider text-slate-500 ${
+                    lang === "bn" ? "font-bn" : ""
+                  }`}
+                >
+                  {t.whatYouLearn}
+                </h4>
+                <ul className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1">
+                  {t.features.map((feature) => (
+                    <li
+                      key={feature}
+                      className={`flex items-center gap-3 rounded-xl border border-slate-200/70 bg-white px-3.5 py-2.5 text-sm font-medium text-[#111827] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8B5CF6]/40 ${
+                        lang === "bn" ? "font-bn" : ""
+                      }`}
+                    >
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-[#8B5CF6]" />
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            {/* Expandable Course Details / Syllabus Section */}
+            {showDetails && (
+              <div
+                id="course-details"
+                className="border-t border-slate-200 bg-white p-6 sm:p-10"
+              >
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+                  <div>
+                    <h4
+                      className={`text-xl font-bold text-[#111827] ${
+                        lang === "bn" ? "font-bn" : ""
+                      }`}
+                    >
+                      {t.detailsHeading}
+                    </h4>
+                    <p
+                      className={`text-sm text-slate-600 mt-1 ${
+                        lang === "bn" ? "font-bn" : ""
+                      }`}
+                    >
+                      {t.detailsSub}
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => onEnroll("Professional")}
+                    className={`inline-flex items-center justify-center gap-2 rounded-xl bg-[#111827] px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#1f2937] active:scale-95 cursor-pointer ${
+                      lang === "bn" ? "font-bn" : ""
+                    }`}
+                  >
+                    {t.enrollBatch}
+                    <ArrowRight className="h-4 w-4 text-[#38BDF8]" />
+                  </button>
+                </div>
+
+                <div className="grid gap-5 md:grid-cols-2">
+                  {t.curriculum.map((mod) => (
+                    <div
+                      key={mod.week}
+                      className="rounded-2xl border border-slate-200 bg-slate-50/60 p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8B5CF6]/40 hover:shadow-md"
+                    >
+                      <span
+                        className={`inline-block rounded-lg bg-[#8B5CF6]/10 px-2.5 py-1 text-xs font-bold text-[#8B5CF6] ${
+                          lang === "bn" ? "font-bn" : ""
+                        }`}
+                      >
+                        {mod.week}
+                      </span>
+                      <h5
+                        className={`mt-2.5 text-base font-bold text-[#111827] ${
+                          lang === "bn" ? "font-bn" : ""
+                        }`}
+                      >
+                        {mod.title}
+                      </h5>
+                      <ul className="mt-3 space-y-2">
+                        {mod.topics.map((topic) => (
+                          <li
+                            key={topic}
+                            className={`flex items-start gap-2 text-sm text-slate-600 ${
+                              lang === "bn" ? "font-bn" : ""
+                            }`}
+                          >
+                            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#38BDF8]" />
+                            <span>{topic}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}

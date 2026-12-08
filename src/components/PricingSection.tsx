@@ -50,8 +50,8 @@ export function PricingSection({ onEnroll }: PricingSectionProps) {
                   <div
                     className={`relative flex w-full flex-col justify-between rounded-3xl p-7 sm:p-8 transition-all duration-300 ${
                       isPopular
-                        ? "border-2 border-[#10B981] bg-gradient-to-br from-[#0F172A] via-[#1E3A8A] to-[#065F46] text-white shadow-2xl shadow-blue-900/20"
-                        : "border border-slate-200 bg-white text-[#0F172A] shadow-lg shadow-slate-900/5 hover:border-[#2563EB]/40"
+                        ? "border-2 border-[#38BDF8] bg-ns-flow text-white shadow-2xl shadow-purple-900/25"
+                        : "border border-slate-200 bg-white text-[#0F172A] shadow-lg shadow-slate-900/5 hover:border-[#0EA5E9]/50"
                     }`}
                   >
                     {isPopular && (

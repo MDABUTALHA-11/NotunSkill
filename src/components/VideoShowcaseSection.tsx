@@ -115,7 +115,7 @@ export function VideoShowcaseSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center mb-12">
           <span
-            className={`inline-flex items-center gap-1.5 rounded-full bg-purple-50 px-3.5 py-1 text-xs font-semibold text-[#8B5CF6] border border-purple-100 ${
+            className={`inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3.5 py-1 text-xs font-semibold text-[#16A34A] border border-emerald-200 ${
               lang === "bn" ? "font-bn" : ""
             }`}
           >

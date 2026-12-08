@@ -19,7 +19,7 @@ export function Footer({ onOpenPolicy }: FooterProps) {
   const cats = UI_COPY[lang].categories.items;
 
   return (
-    <footer className="bg-[#111827] text-slate-300">
+    <footer className="bg-ns-flow text-slate-300">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column */}
@@ -28,7 +28,7 @@ export function Footer({ onOpenPolicy }: FooterProps) {
             <p className="text-sm leading-relaxed text-slate-400 max-w-sm">
               {t.desc}
             </p>
-            <p className="text-xs font-semibold text-[#38BDF8]">
+            <p className="text-xs font-semibold text-[#FACC15]">
               {BRAND.tagline}
             </p>
             <div className="flex items-center gap-3 pt-1">

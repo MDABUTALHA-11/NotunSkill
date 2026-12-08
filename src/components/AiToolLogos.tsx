@@ -38,7 +38,7 @@ export function GeminiLogo({ className = "h-7 w-7" }: { className?: string }) {
   );
 }
 
-export function AiToolsStrip() {
+export function AiToolsStrip({ dark = false }: { dark?: boolean }) {
   const { lang } = useLanguage();
 
   const tools = [
@@ -74,9 +74,9 @@ export function AiToolsStrip() {
   return (
     <div className="mt-8">
       <p
-        className={`text-xs font-semibold uppercase tracking-wider text-slate-500 mb-3 ${
-          lang === "bn" ? "font-bn" : ""
-        }`}
+        className={`text-xs font-semibold uppercase tracking-wider mb-3 ${
+          dark ? "text-slate-300" : "text-slate-500"
+        } ${lang === "bn" ? "font-bn" : ""}`}
       >
         {lang === "bn"
           ? "যে রিয়েল AI টুলগুলো হাতে-কলমে শিখবেন"
@@ -88,7 +88,11 @@ export function AiToolsStrip() {
           return (
             <Tilt3DCard key={tool.name} intensity={10} className="rounded-2xl">
               <div
-                className={`group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-white/95 px-4 py-3 shadow-sm transition-all duration-300 hover:shadow-lg ${tool.border} ${tool.glow} active:scale-[0.98] cursor-default`}
+                className={`group flex items-center gap-3 rounded-2xl border px-4 py-3 shadow-sm transition-all duration-300 hover:shadow-lg ${
+                  dark
+                    ? "border-white/15 bg-white/10 backdrop-blur-md text-white hover:bg-white/15"
+                    : "border-slate-200/90 bg-white/95 text-[#0F172A]"
+                } ${tool.border} ${tool.glow} active:scale-[0.98] cursor-default`}
               >
                 <span
                   className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${tool.bg} ${tool.color} transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6`}
@@ -96,11 +100,13 @@ export function AiToolsStrip() {
                   <Icon className="h-5 w-5" />
                 </span>
                 <div className="min-w-0">
-                  <p className="text-sm font-bold text-[#0F172A]">{tool.name}</p>
+                  <p className={`text-sm font-bold ${dark ? "text-white" : "text-[#0F172A]"}`}>
+                    {tool.name}
+                  </p>
                   <p
-                    className={`truncate text-[11px] text-slate-500 ${
-                      lang === "bn" ? "font-bn" : ""
-                    }`}
+                    className={`truncate text-[11px] ${
+                      dark ? "text-slate-300" : "text-slate-500"
+                    } ${lang === "bn" ? "font-bn" : ""}`}
                   >
                     {tool.tag}
                   </p>

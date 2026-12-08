@@ -55,7 +55,7 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
           <div className="overflow-hidden rounded-3xl border border-blue-100 bg-white shadow-xl shadow-blue-900/5">
             <div className="grid lg:grid-cols-12">
               {/* Left Overview */}
-              <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between bg-gradient-to-br from-[#0F172A] via-[#1E3A8A] to-[#065F46] text-white">
+              <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between bg-ns-flow text-white">
                 <div>
                   <span className="inline-block rounded-full bg-[#FACC15]/20 border border-[#FACC15]/50 px-3 py-1 text-xs font-semibold text-[#FEF08A]">
                     {FEATURED_COURSE.badge}

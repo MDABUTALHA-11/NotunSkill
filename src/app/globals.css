@@ -3,10 +3,11 @@
 @theme inline {
   --color-background: #ffffff;
   --color-foreground: #0f172a;
-  --color-navy: #0f172a;
-  --color-blue: #2563eb;
-  --color-sky: #0ea5e9;
-  --color-green: #10b981;
+  --color-navy: #070b1e;
+  --color-blue: #0ea5e9;
+  --color-violet: #7c3aed;
+  --color-magenta: #c026d3;
+  --color-orange: #f97316;
   --color-yellow: #facc15;
   --font-sans: "Google Sans", "Roboto", var(--font-inter), "Mina", var(--font-hind-siliguri), system-ui, -apple-system, sans-serif;
   --font-bn: "Mina", var(--font-hind-siliguri), "Google Sans", "Roboto", system-ui, sans-serif;
@@ -40,10 +41,34 @@ body {
   }
 }
 
+@keyframes auroraFlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translate3d(2%, -2%, 0) scale(1.06);
+    opacity: 0.95;
+  }
+}
+
 .animate-float-slow {
   animation: floatSlow 4.5s ease-in-out infinite;
 }
 
 .animate-float-delayed {
   animation: floatSlow 5s ease-in-out 1.2s infinite;
+}
+
+.animate-aurora-flow {
+  animation: auroraFlow 10s ease-in-out infinite;
+}
+
+.bg-ns-flow {
+  background:
+    radial-gradient(circle at 18% 30%, rgba(14, 165, 233, 0.42), transparent 46%),
+    radial-gradient(circle at 78% 28%, rgba(249, 115, 22, 0.36), transparent 46%),
+    radial-gradient(circle at 52% 72%, rgba(192, 38, 211, 0.32), transparent 52%),
+    radial-gradient(circle at 86% 78%, rgba(250, 204, 21, 0.24), transparent 42%),
+    linear-gradient(135deg, #070b1e 0%, #111838 48%, #1d1035 100%);
 }

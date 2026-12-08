@@ -31,7 +31,7 @@ export function FaqSection() {
                 key={faq.id}
                 className={`rounded-2xl border transition-colors ${
                   isOpen
-                    ? "border-[#8B5CF6]/40 bg-purple-50/30"
+                    ? "border-[#0284C7]/40 bg-sky-50/40"
                     : "border-slate-200 bg-white hover:border-slate-300"
                 }`}
               >
@@ -41,11 +41,11 @@ export function FaqSection() {
                   className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-transform active:scale-[0.99] cursor-pointer"
                   aria-expanded={isOpen}
                 >
-                  <span className="text-sm font-bold text-[#111827] sm:text-base">
+                  <span className="text-sm font-bold text-[#0F172A] sm:text-base">
                     {faq.question}
                   </span>
                   <ChevronDown
-                    className={`h-5 w-5 shrink-0 text-[#8B5CF6] transition-transform duration-200 ${
+                    className={`h-5 w-5 shrink-0 text-[#0284C7] transition-transform duration-200 ${
                       isOpen ? "rotate-180" : ""
                     }`}
                   />

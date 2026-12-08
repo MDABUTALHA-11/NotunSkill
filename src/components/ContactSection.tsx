@@ -67,14 +67,14 @@ export function ContactSection() {
           <Reveal className="lg:col-span-5 space-y-6">
             <div>
               <span
-                className={`inline-block rounded-full bg-purple-50 px-3.5 py-1 text-xs font-semibold text-[#8B5CF6] border border-purple-100 ${
+                className={`inline-block rounded-full bg-emerald-50 px-3.5 py-1 text-xs font-semibold text-[#16A34A] border border-emerald-200 ${
                   lang === "bn" ? "font-bn" : ""
                 }`}
               >
                 {t.eyebrow}
               </span>
               <h2
-                className={`mt-3 text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl ${
+                className={`mt-3 text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl ${
                   lang === "bn" ? "font-bn" : ""
                 }`}
               >
@@ -250,11 +250,11 @@ export function ContactSection() {
                   <button
                     type="submit"
                     disabled={submitting}
-                    className={`inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#111827] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-[#1f2937] active:scale-[0.98] disabled:opacity-60 cursor-pointer ${
+                    className={`inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#0284C7] to-[#16A34A] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:opacity-95 active:scale-[0.98] disabled:opacity-60 cursor-pointer ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
-                    <Send className="h-4 w-4 text-[#38BDF8]" />
+                    <Send className="h-4 w-4 text-[#FACC15]" />
                     {submitting
                       ? lang === "bn"
                         ? "পাঠানো হচ্ছে..."

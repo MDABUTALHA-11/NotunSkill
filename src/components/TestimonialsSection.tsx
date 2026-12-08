@@ -40,7 +40,7 @@ export function TestimonialsSection() {
                   </span>
                 </div>
 
-                <Quote className="mt-4 h-6 w-6 text-[#8B5CF6]/30" />
+                <Quote className="mt-4 h-6 w-6 text-[#0284C7]/35" />
                 <p className="mt-2 text-sm leading-relaxed text-slate-600">
                   &ldquo;{item.quote}&rdquo;
                 </p>

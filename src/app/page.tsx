@@ -10,6 +10,7 @@ import { PricingSection } from "@/components/PricingSection";
 import { CategoriesSection } from "@/components/CategoriesSection";
 import { AboutBenefitsSection } from "@/components/AboutBenefitsSection";
 import { StudentProjectsSection } from "@/components/StudentProjectsSection";
+import { VideoShowcaseSection } from "@/components/VideoShowcaseSection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
 import { FaqSection } from "@/components/FaqSection";
 import { ContactSection } from "@/components/ContactSection";
@@ -42,6 +43,7 @@ export default function HomePage() {
           <CategoriesSection />
           <AboutBenefitsSection />
           <StudentProjectsSection />
+          <VideoShowcaseSection />
           <TestimonialsSection />
           <FaqSection />
           <ContactSection />

@@ -31,15 +31,15 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
         {/* Section Header */}
         <Reveal className="mx-auto max-w-2xl text-center mb-12">
           <span
-            className={`inline-flex items-center gap-1.5 rounded-full bg-purple-50 px-3.5 py-1 text-xs font-semibold text-[#8B5CF6] border border-purple-100 ${
+            className={`inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3.5 py-1 text-xs font-semibold text-[#059669] border border-emerald-200 ${
               lang === "bn" ? "font-bn" : ""
             }`}
           >
-            <Sparkles className="h-3.5 w-3.5" />
+            <Sparkles className="h-3.5 w-3.5 text-[#10B981]" />
             {t.eyebrow}
           </span>
           <h2
-            className={`mt-3 text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl ${
+            className={`mt-3 text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl ${
               lang === "bn" ? "font-bn" : ""
             }`}
           >
@@ -52,12 +52,12 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
 
         {/* Featured Course Card */}
         <Reveal delayMs={100}>
-          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl shadow-slate-900/5">
+          <div className="overflow-hidden rounded-3xl border border-blue-100 bg-white shadow-xl shadow-blue-900/5">
             <div className="grid lg:grid-cols-12">
               {/* Left Overview */}
-              <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between bg-gradient-to-br from-[#111827] via-[#111827] to-[#1e1b4b] text-white">
+              <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between bg-gradient-to-br from-[#0F172A] via-[#1E3A8A] to-[#065F46] text-white">
                 <div>
-                  <span className="inline-block rounded-full bg-[#8B5CF6]/20 border border-[#8B5CF6]/40 px-3 py-1 text-xs font-semibold text-[#38BDF8]">
+                  <span className="inline-block rounded-full bg-[#FACC15]/20 border border-[#FACC15]/50 px-3 py-1 text-xs font-semibold text-[#FEF08A]">
                     {FEATURED_COURSE.badge}
                   </span>
                   <h3 className="mt-4 text-2xl font-bold sm:text-3xl lg:text-4xl">
@@ -67,7 +67,7 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
                     {t.courseSubtitle}
                   </p>
                   <p
-                    className={`mt-4 text-sm leading-relaxed text-slate-300 sm:text-base ${
+                    className={`mt-4 text-sm leading-relaxed text-slate-200 sm:text-base ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
@@ -75,16 +75,16 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
                   </p>
 
                   <div
-                    className={`mt-6 flex flex-wrap gap-3 text-xs font-medium text-slate-200 ${
+                    className={`mt-6 flex flex-wrap gap-3 text-xs font-medium text-slate-100 ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
                     <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
-                      <Clock className="h-3.5 w-3.5 text-[#38BDF8]" />
+                      <Clock className="h-3.5 w-3.5 text-[#FACC15]" />
                       {t.duration}
                     </span>
                     <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
-                      <Globe2 className="h-3.5 w-3.5 text-[#8B5CF6]" />
+                      <Globe2 className="h-3.5 w-3.5 text-[#34D399]" />
                       {t.language}
                     </span>
                     <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
@@ -98,20 +98,20 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
                   <button
                     type="button"
                     onClick={() => setShowDetails((prev) => !prev)}
-                    className={`inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#111827] transition-all duration-200 hover:bg-slate-100 active:scale-95 cursor-pointer ${
+                    className={`inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#0F172A] transition-all duration-200 hover:bg-slate-100 active:scale-95 cursor-pointer ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
                     {t.viewDetails}
                     {showDetails ? (
-                      <ChevronUp className="h-4 w-4 text-[#8B5CF6]" />
+                      <ChevronUp className="h-4 w-4 text-[#2563EB]" />
                     ) : (
-                      <ChevronDown className="h-4 w-4 text-[#8B5CF6]" />
+                      <ChevronDown className="h-4 w-4 text-[#2563EB]" />
                     )}
                   </button>
                   <a
                     href="#pricing"
-                    className={`inline-flex items-center gap-2 rounded-xl bg-[#8B5CF6] px-5 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#7C3AED] active:scale-95 ${
+                    className={`inline-flex items-center gap-2 rounded-xl bg-[#FACC15] px-5 py-3 text-sm font-bold text-[#0F172A] transition-all duration-200 hover:bg-[#EAB308] active:scale-95 ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
@@ -134,11 +134,11 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
                   {t.features.map((feature) => (
                     <li
                       key={feature}
-                      className={`flex items-center gap-3 rounded-xl border border-slate-200/70 bg-white px-3.5 py-2.5 text-sm font-medium text-[#111827] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#8B5CF6]/40 ${
+                      className={`flex items-center gap-3 rounded-xl border border-slate-200/70 bg-white px-3.5 py-2.5 text-sm font-medium text-[#0F172A] shadow-2xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#10B981]/50 ${
                         lang === "bn" ? "font-bn" : ""
                       }`}
                     >
-                      <CheckCircle2 className="h-4 w-4 shrink-0 text-[#8B5CF6]" />
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-[#10B981]" />
                       <span>{feature}</span>
                     </li>
                   ))}

@@ -48,14 +48,14 @@ export function Navbar({ onOpenLogin }: NavbarProps) {
             role="group"
             aria-label="Language switcher"
           >
-            <Languages className="ml-1.5 mr-1 h-3.5 w-3.5 text-[#8B5CF6]" />
+            <Languages className="ml-1.5 mr-1 h-3.5 w-3.5 text-[#2563EB]" />
             <button
               type="button"
               onClick={() => setLang("en")}
               className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition-all cursor-pointer ${
                 lang === "en"
-                  ? "bg-[#111827] text-white shadow-2xs"
-                  : "text-slate-600 hover:text-[#111827]"
+                  ? "bg-[#2563EB] text-white shadow-2xs"
+                  : "text-slate-600 hover:text-[#0F172A]"
               }`}
             >
               EN
@@ -65,8 +65,8 @@ export function Navbar({ onOpenLogin }: NavbarProps) {
               onClick={() => setLang("bn")}
               className={`font-bn rounded-lg px-2.5 py-1 text-xs font-semibold transition-all cursor-pointer ${
                 lang === "bn"
-                  ? "bg-[#8B5CF6] text-white shadow-2xs"
-                  : "text-slate-600 hover:text-[#111827]"
+                  ? "bg-[#10B981] text-white shadow-2xs"
+                  : "text-slate-600 hover:text-[#0F172A]"
               }`}
             >
               বাংলা
@@ -76,17 +76,17 @@ export function Navbar({ onOpenLogin }: NavbarProps) {
           <button
             type="button"
             onClick={onOpenLogin}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-[#111827] transition-colors hover:border-slate-300 hover:bg-slate-50 cursor-pointer"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-[#0F172A] transition-colors hover:border-blue-300 hover:bg-blue-50/40 cursor-pointer"
           >
-            <LogIn className="h-4 w-4 text-[#8B5CF6]" />
+            <LogIn className="h-4 w-4 text-[#10B981]" />
             {t.login}
           </button>
           <a
             href="#courses"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#111827] px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#1f2937] hover:shadow-md"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-[#2563EB] to-[#0EA5E9] px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-blue-500/20 transition-all hover:opacity-95 hover:shadow-md active:scale-95"
           >
             {t.explore}
-            <ArrowRight className="h-4 w-4 text-[#38BDF8]" />
+            <ArrowRight className="h-4 w-4 text-[#FACC15]" />
           </a>
         </div>
 

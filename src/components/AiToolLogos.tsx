@@ -2,6 +2,7 @@
 
 import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { Tilt3DCard } from "./Tilt3DCard";
 
 export function ChatGptLogo({ className = "h-7 w-7" }: { className?: string }) {
   return (
@@ -85,26 +86,27 @@ export function AiToolsStrip() {
         {tools.map((tool) => {
           const Icon = tool.icon;
           return (
-            <div
-              key={tool.name}
-              className={`group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-white/90 px-4 py-3 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg ${tool.border} ${tool.glow} active:scale-[0.98] cursor-default`}
-            >
-              <span
-                className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${tool.bg} ${tool.color} transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6`}
+            <Tilt3DCard key={tool.name} intensity={10} className="rounded-2xl">
+              <div
+                className={`group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-white/95 px-4 py-3 shadow-sm transition-all duration-300 hover:shadow-lg ${tool.border} ${tool.glow} active:scale-[0.98] cursor-default`}
               >
-                <Icon className="h-5 w-5" />
-              </span>
-              <div className="min-w-0">
-                <p className="text-sm font-bold text-[#111827]">{tool.name}</p>
-                <p
-                  className={`truncate text-[11px] text-slate-500 ${
-                    lang === "bn" ? "font-bn" : ""
-                  }`}
+                <span
+                  className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${tool.bg} ${tool.color} transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6`}
                 >
-                  {tool.tag}
-                </p>
+                  <Icon className="h-5 w-5" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-sm font-bold text-[#0F172A]">{tool.name}</p>
+                  <p
+                    className={`truncate text-[11px] text-slate-500 ${
+                      lang === "bn" ? "font-bn" : ""
+                    }`}
+                  >
+                    {tool.tag}
+                  </p>
+                </div>
               </div>
-            </div>
+            </Tilt3DCard>
           );
         })}
       </div>

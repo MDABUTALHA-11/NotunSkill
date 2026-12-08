@@ -4,6 +4,7 @@ import React from "react";
 import { Globe, ExternalLink, Sparkles } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { Reveal } from "./Reveal";
+import { Tilt3DCard } from "./Tilt3DCard";
 
 interface WebsiteItem {
   id: string;
@@ -97,7 +98,8 @@ export function WebsiteShowcaseSection() {
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {WEBSITES.map((site, idx) => (
             <Reveal key={site.id} delayMs={idx * 100}>
-              <div className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-[#38BDF8]/60 hover:shadow-xl hover:shadow-slate-900/5">
+              <Tilt3DCard intensity={6} className="h-full rounded-3xl">
+                <div className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:border-[#2563EB]/50 hover:shadow-xl hover:shadow-blue-900/10">
                 {/* Browser Frame Header */}
                 <div className="flex items-center gap-2 border-b border-slate-200 bg-slate-50 px-4 py-2.5">
                   <div className="flex items-center gap-1.5">
@@ -159,16 +161,17 @@ export function WebsiteShowcaseSection() {
                       href={site.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#111827] px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#1f2937] active:scale-95 ${
+                      className={`inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#2563EB] px-4 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#1D4ED8] active:scale-95 ${
                         lang === "bn" ? "font-bn" : ""
                       }`}
                     >
                       {lang === "bn" ? "লাইভ সাইট দেখুন" : "Visit Live Site"}
-                      <ExternalLink className="h-4 w-4 text-[#38BDF8]" />
+                      <ExternalLink className="h-4 w-4 text-[#FACC15]" />
                     </a>
                   </div>
                 </div>
               </div>
+              </Tilt3DCard>
             </Reveal>
           ))}
         </div>

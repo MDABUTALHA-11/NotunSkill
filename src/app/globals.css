@@ -2,10 +2,12 @@
 
 @theme inline {
   --color-background: #ffffff;
-  --color-foreground: #111827;
-  --color-navy: #111827;
-  --color-purple: #8b5cf6;
-  --color-sky: #38bdf8;
+  --color-foreground: #0f172a;
+  --color-navy: #0f172a;
+  --color-blue: #2563eb;
+  --color-sky: #0ea5e9;
+  --color-green: #10b981;
+  --color-yellow: #facc15;
   --font-sans: "Google Sans", "Roboto", var(--font-inter), "Mina", var(--font-hind-siliguri), system-ui, -apple-system, sans-serif;
   --font-bn: "Mina", var(--font-hind-siliguri), "Google Sans", "Roboto", system-ui, sans-serif;
   --font-display: "Archivo Black", "Alfa Slab One", "Google Sans", sans-serif;
@@ -17,7 +19,7 @@ html {
 
 body {
   background-color: #ffffff;
-  color: #111827;
+  color: #0f172a;
   font-family: var(--font-sans);
 }
 
@@ -31,10 +33,10 @@ body {
 
 @keyframes floatSlow {
   0%, 100% {
-    transform: translateY(0px);
+    transform: translateY(0px) translateZ(20px);
   }
   50% {
-    transform: translateY(-6px);
+    transform: translateY(-7px) translateZ(20px);
   }
 }
 
@@ -44,84 +46,4 @@ body {
 
 .animate-float-delayed {
   animation: floatSlow 5s ease-in-out 1.2s infinite;
-}
-
-@keyframes climaxScrollLtr {
-  0% {
-    transform: translate3d(-50%, 0, 0);
-  }
-  100% {
-    transform: translate3d(0%, 0, 0);
-  }
-}
-
-.animate-climax-ltr {
-  animation: climaxScrollLtr 32s linear infinite;
-}
-
-.animate-climax-ltr:hover {
-  animation-play-state: paused;
-}
-
-.climax-card-75 {
-  transform: skewX(-15deg);
-}
-
-.climax-card-75-inner {
-  transform: skewX(15deg) scale(1.18);
-}
-
-@keyframes gifStyleMotion {
-  0% {
-    transform: scale(1.02) translate(0px, 0px);
-    filter: saturate(1.25) contrast(1.08);
-  }
-  25% {
-    transform: scale(1.09) translate(-8px, -4px);
-    filter: saturate(1.4) contrast(1.12) hue-rotate(6deg);
-  }
-  50% {
-    transform: scale(1.12) translate(6px, -6px);
-    filter: saturate(1.3) contrast(1.15) hue-rotate(-6deg);
-  }
-  75% {
-    transform: scale(1.07) translate(8px, 4px);
-    filter: saturate(1.45) contrast(1.1);
-  }
-  100% {
-    transform: scale(1.02) translate(0px, 0px);
-    filter: saturate(1.25) contrast(1.08);
-  }
-}
-
-.animate-gif-style {
-  animation: gifStyleMotion 3.2s steps(12, end) infinite;
-}
-
-@keyframes cardFlopIn {
-  0% {
-    opacity: 0.7;
-    transform: perspective(900px) rotateY(-18deg) rotateX(6deg) scale(0.95);
-  }
-  55% {
-    opacity: 1;
-    transform: perspective(900px) rotateY(8deg) rotateX(-2deg) scale(1.02);
-  }
-  100% {
-    opacity: 1;
-    transform: perspective(900px) rotateY(0deg) rotateX(0deg) scale(1);
-  }
-}
-
-.animate-card-flop {
-  animation: cardFlopIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-.shuffle-card-3d {
-  transform-style: preserve-3d;
-  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s ease, border-color 0.3s ease;
-}
-
-.shuffle-card-3d:hover {
-  transform: perspective(900px) translateY(-10px) rotateX(5deg) rotateY(-6deg) scale(1.03);
 }

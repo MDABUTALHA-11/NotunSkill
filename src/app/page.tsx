@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { Navbar } from "@/components/Navbar";
-import { ClimaxShowcaseStrip } from "@/components/ClimaxShowcaseStrip";
 import { HeroSection } from "@/components/HeroSection";
 import { FeaturedCourseSection } from "@/components/FeaturedCourseSection";
 import { PricingSection } from "@/components/PricingSection";
@@ -35,7 +34,6 @@ export default function HomePage() {
     <LanguageProvider>
       <div className="min-h-screen flex flex-col bg-white text-[#111827]">
         <Navbar onOpenLogin={() => setLoginOpen(true)} />
-        <ClimaxShowcaseStrip />
 
         <main className="flex-1">
           <HeroSection onJoinNow={() => handleOpenEnroll("Professional")} />

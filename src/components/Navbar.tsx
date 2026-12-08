@@ -120,7 +120,7 @@ export function Navbar({ onOpenLogin }: NavbarProps) {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex items-center justify-center rounded-xl border border-slate-200 p-2 text-[#111827] cursor-pointer"
+            className="inline-flex min-h-[40px] min-w-[40px] items-center justify-center rounded-xl border border-slate-200 p-2 text-[#111827] active:scale-95 transition-transform cursor-pointer"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
           >

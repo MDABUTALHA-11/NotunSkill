@@ -32,7 +32,7 @@ export default function HomePage() {
 
   return (
     <LanguageProvider>
-      <div className="min-h-screen flex flex-col bg-white text-[#111827]">
+      <div className="min-h-screen flex flex-col overflow-x-hidden bg-white text-[#111827]">
         <Navbar onOpenLogin={() => setLoginOpen(true)} />
 
         <main className="flex-1">

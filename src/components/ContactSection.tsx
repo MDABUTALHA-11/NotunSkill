@@ -199,7 +199,7 @@ export function ContactSection() {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder={t.namePlaceholder}
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm text-[#111827] placeholder:text-slate-400 focus:border-[#8B5CF6] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#8B5CF6]/20"
+                        className="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-base sm:text-sm text-[#111827] placeholder:text-slate-400 focus:border-[#8B5CF6] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#8B5CF6]/20"
                       />
                     </div>
                     <div>
@@ -218,7 +218,7 @@ export function ContactSection() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder={t.contactPlaceholder}
-                        className="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-sm text-[#111827] placeholder:text-slate-400 focus:border-[#8B5CF6] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#8B5CF6]/20"
+                        className="w-full rounded-xl border border-slate-200 bg-slate-50/50 px-4 py-3 text-base sm:text-sm text-[#111827] placeholder:text-slate-400 focus:border-[#8B5CF6] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#8B5CF6]/20"
                       />
                     </div>
                   </div>

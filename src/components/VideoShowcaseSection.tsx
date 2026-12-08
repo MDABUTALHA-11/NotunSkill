@@ -209,7 +209,7 @@ export function VideoShowcaseSection() {
           {YOUTUBE_SHORTS.map((short, idx) => (
             <Reveal key={short.id} delayMs={idx * 100}>
               <div className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-red-300 hover:shadow-xl hover:shadow-slate-900/5">
-                <div className="relative mx-auto w-full aspect-[9/16] max-h-[460px] bg-[#111827]">
+                <div className="relative mx-auto w-full aspect-[9/16] max-h-[380px] sm:max-h-[460px] bg-[#111827]">
                   <iframe
                     src={`https://www.youtube.com/embed/${short.videoId}`}
                     title={lang === "bn" ? short.titleBn : short.titleEn}

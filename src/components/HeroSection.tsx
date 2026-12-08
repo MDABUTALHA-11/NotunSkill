@@ -20,7 +20,7 @@ export function HeroSection({ onJoinNow }: HeroSectionProps) {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-ns-flow pt-12 pb-18 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28 text-white"
+      className="relative overflow-hidden bg-ns-flow pt-8 pb-14 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28 text-white"
     >
       {/* Flowing nebula image backdrop blended softly */}
       <div
@@ -89,10 +89,10 @@ export function HeroSection({ onJoinNow }: HeroSectionProps) {
               {t.description}
             </p>
 
-            <div className="flex flex-wrap items-center gap-3.5 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-2">
               <a
                 href="#courses"
-                className={`inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#0EA5E9] to-[#7C3AED] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-sky-500/25 transition-all duration-200 hover:opacity-95 hover:-translate-y-0.5 active:scale-95 ${
+                className={`inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#0EA5E9] to-[#7C3AED] px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-sky-500/25 transition-all duration-200 hover:opacity-95 hover:-translate-y-0.5 active:scale-95 ${
                   lang === "bn" ? "font-bn" : ""
                 }`}
               >
@@ -102,7 +102,7 @@ export function HeroSection({ onJoinNow }: HeroSectionProps) {
               <button
                 type="button"
                 onClick={onJoinNow}
-                className={`inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#F97316] to-[#FACC15] px-6 py-3.5 text-sm font-bold text-[#0F172A] shadow-lg shadow-orange-500/25 transition-all duration-200 hover:opacity-95 hover:-translate-y-0.5 active:scale-95 cursor-pointer ${
+                className={`inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#F97316] to-[#FACC15] px-6 py-3.5 text-sm font-bold text-[#0F172A] shadow-lg shadow-orange-500/25 transition-all duration-200 hover:opacity-95 hover:-translate-y-0.5 active:scale-95 cursor-pointer ${
                   lang === "bn" ? "font-bn" : ""
                 }`}
               >
@@ -174,6 +174,16 @@ export function HeroSection({ onJoinNow }: HeroSectionProps) {
                     {t.badge2Sub}
                   </p>
                 </div>
+              </div>
+
+              {/* Compact Mobile Badge */}
+              <div className="mt-3 flex sm:hidden items-center justify-between rounded-2xl border border-white/15 bg-[#0F172A]/85 px-4 py-2.5 backdrop-blur-md">
+                <span className={`text-xs font-bold text-white ${lang === "bn" ? "font-bn" : ""}`}>
+                  {t.badge2Title}
+                </span>
+                <span className={`text-xs font-bold text-[#FACC15] ${lang === "bn" ? "font-bn" : ""}`}>
+                  {t.badge2Sub}
+                </span>
               </div>
             </div>
           </Reveal>

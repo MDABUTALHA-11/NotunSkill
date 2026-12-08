@@ -20,6 +20,15 @@ export function Tilt3DCard({
   const [glare, setGlare] = useState({ x: 50, y: 50, opacity: 0 });
 
   const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    // Skip 3D hover tilt on touch-only mobile devices for smooth scrolling
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia &&
+      !window.matchMedia("(hover: hover) and (pointer: fine)").matches
+    ) {
+      return;
+    }
+
     const el = cardRef.current;
     if (!el) return;
     const rect = el.getBoundingClientRect();

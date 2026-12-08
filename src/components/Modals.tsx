@@ -22,7 +22,7 @@ function ModalBackdrop({ onClose, children, title }: ModalBackdropProps) {
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-md rounded-3xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xl"
+        className="relative w-full max-w-md max-h-[90vh] overflow-y-auto rounded-3xl border border-slate-200 bg-white p-5 sm:p-7 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button

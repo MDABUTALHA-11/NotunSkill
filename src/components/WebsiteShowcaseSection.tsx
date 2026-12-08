@@ -113,7 +113,7 @@ export function WebsiteShowcaseSection() {
                 </div>
 
                 {/* Live Website Preview */}
-                <div className="relative h-56 w-full overflow-hidden bg-slate-100">
+                <div className="relative h-48 sm:h-56 w-full overflow-hidden bg-slate-100">
                   <iframe
                     src={site.url}
                     title={lang === "bn" ? site.titleBn : site.titleEn}

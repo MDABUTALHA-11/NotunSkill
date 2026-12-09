@@ -17,6 +17,10 @@ const hindSiliguri = Hind_Siliguri({
 
 export const metadata: Metadata = {
   title: "NotunSkill (নতুন Skill) — Learn New Skills. Create New Possibilities.",
+  icons: {
+    icon: "/images/notunskill-ns-logo.jpg",
+    apple: "/images/notunskill-ns-logo.jpg",
+  },
   description:
     "Bangladesh's beginner-friendly online learning platform. Learn AI, Content Creation, YouTube, Instagram, ChatGPT, Claude, Gemini, and practical digital skills in Bangla & English.",
   keywords: [

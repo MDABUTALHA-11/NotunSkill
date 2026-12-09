@@ -2,8 +2,8 @@
 
 @theme inline {
   --color-background: #ffffff;
-  --color-foreground: #0f172a;
-  --color-navy: #070b1e;
+  --color-foreground: #000000;
+  --color-navy: #000000;
   --color-blue: #0ea5e9;
   --color-violet: #7c3aed;
   --color-magenta: #c026d3;
@@ -20,7 +20,7 @@ html {
 
 body {
   background-color: #ffffff;
-  color: #0f172a;
+  color: #000000;
   font-family: var(--font-sans);
 }
 
@@ -44,11 +44,11 @@ body {
 @keyframes auroraFlow {
   0%, 100% {
     transform: translate3d(0, 0, 0) scale(1);
-    opacity: 0.75;
+    opacity: 0.65;
   }
   50% {
     transform: translate3d(2%, -2%, 0) scale(1.06);
-    opacity: 0.95;
+    opacity: 0.9;
   }
 }
 
@@ -66,9 +66,9 @@ body {
 
 .bg-ns-flow {
   background:
-    radial-gradient(circle at 18% 30%, rgba(14, 165, 233, 0.42), transparent 46%),
-    radial-gradient(circle at 78% 28%, rgba(249, 115, 22, 0.36), transparent 46%),
-    radial-gradient(circle at 52% 72%, rgba(192, 38, 211, 0.32), transparent 52%),
-    radial-gradient(circle at 86% 78%, rgba(250, 204, 21, 0.24), transparent 42%),
-    linear-gradient(135deg, #070b1e 0%, #111838 48%, #1d1035 100%);
+    radial-gradient(circle at 15% 25%, rgba(14, 165, 233, 0.14), transparent 45%),
+    radial-gradient(circle at 82% 22%, rgba(250, 204, 21, 0.16), transparent 45%),
+    radial-gradient(circle at 52% 75%, rgba(139, 92, 246, 0.10), transparent 50%),
+    radial-gradient(circle at 88% 78%, rgba(16, 185, 129, 0.12), transparent 42%),
+    linear-gradient(180deg, #ffffff 0%, #f8fafc 55%, #ffffff 100%);
 }

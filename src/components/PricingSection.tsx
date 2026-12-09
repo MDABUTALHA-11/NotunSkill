@@ -18,25 +18,25 @@ export function PricingSection({ onEnroll }: PricingSectionProps) {
   return (
     <section
       id="pricing"
-      className="py-16 sm:py-24 bg-gradient-to-b from-[#EFF6FF]/60 via-white to-[#ECFDF5]/40"
+      className="py-16 sm:py-24 bg-gradient-to-b from-slate-50/70 via-white to-slate-50/50"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center mb-14">
           <span
-            className={`inline-flex items-center gap-1.5 rounded-full bg-[#FEF9C3] px-3.5 py-1 text-xs font-semibold text-[#0F172A] border border-yellow-300 ${
+            className={`inline-flex items-center gap-1.5 rounded-full bg-[#FEF9C3] px-3.5 py-1 text-xs font-semibold text-black border border-yellow-300 ${
               lang === "bn" ? "font-bn" : ""
             }`}
           >
             {t.eyebrow}
           </span>
           <h2
-            className={`mt-3 text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl ${
+            className={`mt-3 text-3xl font-bold tracking-tight text-black sm:text-4xl ${
               lang === "bn" ? "font-bn" : ""
             }`}
           >
             {t.title}
           </h2>
-          <p className={`mt-3 text-base text-slate-600 ${lang === "bn" ? "font-bn" : ""}`}>
+          <p className={`mt-3 text-base text-neutral-700 ${lang === "bn" ? "font-bn" : ""}`}>
             {t.subtitle}
           </p>
         </Reveal>
@@ -50,14 +50,14 @@ export function PricingSection({ onEnroll }: PricingSectionProps) {
                   <div
                     className={`relative flex w-full flex-col justify-between rounded-3xl p-7 sm:p-8 transition-all duration-300 ${
                       isPopular
-                        ? "border-2 border-[#38BDF8] bg-ns-flow text-white shadow-2xl shadow-purple-900/25"
-                        : "border border-slate-200 bg-white text-[#0F172A] shadow-lg shadow-slate-900/5 hover:border-[#0EA5E9]/50"
+                        ? "border-2 border-[#0284C7] bg-gradient-to-br from-white via-sky-50/70 to-amber-50/50 text-black shadow-2xl shadow-sky-900/10"
+                        : "border border-slate-200 bg-white text-black shadow-lg shadow-slate-900/5 hover:border-[#0EA5E9]/50"
                     }`}
                   >
                     {isPopular && (
                       <div className="absolute -top-4 left-1/2 -translate-x-1/2">
                         <span
-                          className={`inline-flex items-center gap-1.5 rounded-full bg-[#FACC15] px-4 py-1 text-xs font-bold text-[#0F172A] shadow-md ${
+                          className={`inline-flex items-center gap-1.5 rounded-full bg-[#FACC15] px-4 py-1 text-xs font-bold text-black shadow-md ${
                             lang === "bn" ? "font-bn" : ""
                           }`}
                         >
@@ -68,17 +68,13 @@ export function PricingSection({ onEnroll }: PricingSectionProps) {
                     )}
 
                     <div>
-                      <h3
-                        className={`text-xl font-bold ${
-                          isPopular ? "text-white" : "text-[#0F172A]"
-                        }`}
-                      >
+                      <h3 className="text-xl font-bold text-black">
                         {tier.name}
                       </h3>
                       <p
-                        className={`mt-1 text-sm ${
-                          isPopular ? "text-slate-200" : "text-slate-500"
-                        } ${lang === "bn" ? "font-bn" : ""}`}
+                        className={`mt-1 text-sm text-neutral-700 ${
+                          lang === "bn" ? "font-bn" : ""
+                        }`}
                       >
                         {tier.subtitle}
                       </p>
@@ -86,20 +82,16 @@ export function PricingSection({ onEnroll }: PricingSectionProps) {
                       <div className="mt-6 flex items-baseline gap-3">
                         <span
                           className={`text-4xl font-extrabold tracking-tight ${
-                            isPopular ? "text-[#FACC15]" : "text-[#2563EB]"
+                            isPopular ? "text-[#0284C7]" : "text-black"
                           } ${lang === "bn" ? "font-bn" : ""}`}
                         >
                           {tier.firstBatchPrice}
                         </span>
                         <div className={`flex flex-col text-xs ${lang === "bn" ? "font-bn" : ""}`}>
-                          <span
-                            className={`font-semibold ${
-                              isPopular ? "text-[#34D399]" : "text-[#10B981]"
-                            }`}
-                          >
+                          <span className="font-semibold text-[#16A34A]">
                             {t.firstBatch}
                           </span>
-                          <span className="line-through text-slate-400">
+                          <span className="line-through text-neutral-500">
                             {t.regular} {tier.regularPrice}
                           </span>
                         </div>
@@ -113,20 +105,10 @@ export function PricingSection({ onEnroll }: PricingSectionProps) {
                               lang === "bn" ? "font-bn" : ""
                             }`}
                           >
-                            <span
-                              className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
-                                isPopular
-                                  ? "bg-[#10B981]/25 text-[#34D399]"
-                                  : "bg-emerald-50 text-[#10B981]"
-                              }`}
-                            >
+                            <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-[#16A34A]">
                               <Check className="h-3.5 w-3.5" />
                             </span>
-                            <span
-                              className={isPopular ? "text-slate-100" : "text-slate-700"}
-                            >
-                              {feature}
-                            </span>
+                            <span className="text-neutral-900">{feature}</span>
                           </li>
                         ))}
                       </ul>
@@ -137,8 +119,8 @@ export function PricingSection({ onEnroll }: PricingSectionProps) {
                       onClick={() => onEnroll(tier.name)}
                       className={`mt-8 inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm font-semibold transition-all duration-200 active:scale-95 cursor-pointer ${
                         isPopular
-                          ? "bg-[#FACC15] text-[#0F172A] font-bold shadow-lg shadow-yellow-400/25 hover:bg-[#EAB308]"
-                          : "bg-[#2563EB] text-white hover:bg-[#1D4ED8]"
+                          ? "bg-[#FACC15] text-black font-bold shadow-md shadow-amber-400/25 hover:bg-[#EAB308]"
+                          : "bg-black text-white hover:bg-neutral-800"
                       } ${lang === "bn" ? "font-bn" : ""}`}
                     >
                       {t.enrollBtn}

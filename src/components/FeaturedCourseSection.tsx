@@ -55,19 +55,19 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
           <div className="overflow-hidden rounded-3xl border border-blue-100 bg-white shadow-xl shadow-blue-900/5">
             <div className="grid lg:grid-cols-12">
               {/* Left Overview */}
-              <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between bg-ns-flow text-white">
+              <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-between bg-gradient-to-br from-white via-sky-50/70 to-amber-50/50 text-black border-b lg:border-b-0 lg:border-r border-slate-200">
                 <div>
-                  <span className="inline-block rounded-full bg-[#FACC15]/20 border border-[#FACC15]/50 px-3 py-1 text-xs font-semibold text-[#FEF08A]">
+                  <span className="inline-block rounded-full bg-amber-100 border border-amber-300 px-3 py-1 text-xs font-semibold text-black">
                     {FEATURED_COURSE.badge}
                   </span>
-                  <h3 className="mt-4 text-2xl font-bold sm:text-3xl lg:text-4xl">
+                  <h3 className="mt-4 text-2xl font-bold text-black sm:text-3xl lg:text-4xl">
                     {t.courseTitle}
                   </h3>
-                  <p className="mt-2 text-sm font-semibold text-[#38BDF8] sm:text-base">
+                  <p className="mt-2 text-sm font-semibold text-[#0284C7] sm:text-base">
                     {t.courseSubtitle}
                   </p>
                   <p
-                    className={`mt-4 text-sm leading-relaxed text-slate-200 sm:text-base ${
+                    className={`mt-4 text-sm leading-relaxed text-neutral-800 sm:text-base ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
@@ -75,20 +75,20 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
                   </p>
 
                   <div
-                    className={`mt-6 flex flex-wrap gap-3 text-xs font-medium text-slate-100 ${
+                    className={`mt-6 flex flex-wrap gap-3 text-xs font-medium text-black ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
-                    <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
-                      <Clock className="h-3.5 w-3.5 text-[#FACC15]" />
+                    <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5">
+                      <Clock className="h-3.5 w-3.5 text-[#F59E0B]" />
                       {t.duration}
                     </span>
-                    <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
-                      <Globe2 className="h-3.5 w-3.5 text-[#34D399]" />
+                    <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5">
+                      <Globe2 className="h-3.5 w-3.5 text-[#16A34A]" />
                       {t.language}
                     </span>
-                    <span className="inline-flex items-center gap-1.5 rounded-lg bg-white/10 px-3 py-1.5">
-                      <BookOpen className="h-3.5 w-3.5 text-[#38BDF8]" />
+                    <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5">
+                      <BookOpen className="h-3.5 w-3.5 text-[#0284C7]" />
                       {t.level}
                     </span>
                   </div>
@@ -98,20 +98,20 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
                   <button
                     type="button"
                     onClick={() => setShowDetails((prev) => !prev)}
-                    className={`inline-flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#0F172A] transition-all duration-200 hover:bg-slate-100 active:scale-95 cursor-pointer ${
+                    className={`inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-black transition-all duration-200 hover:bg-slate-50 active:scale-95 cursor-pointer ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >
                     {t.viewDetails}
                     {showDetails ? (
-                      <ChevronUp className="h-4 w-4 text-[#2563EB]" />
+                      <ChevronUp className="h-4 w-4 text-[#0284C7]" />
                     ) : (
-                      <ChevronDown className="h-4 w-4 text-[#2563EB]" />
+                      <ChevronDown className="h-4 w-4 text-[#0284C7]" />
                     )}
                   </button>
                   <a
                     href="#pricing"
-                    className={`inline-flex items-center gap-2 rounded-xl bg-[#FACC15] px-5 py-3 text-sm font-bold text-[#0F172A] transition-all duration-200 hover:bg-[#EAB308] active:scale-95 ${
+                    className={`inline-flex items-center gap-2 rounded-xl bg-[#FACC15] px-5 py-3 text-sm font-bold text-black transition-all duration-200 hover:bg-[#EAB308] active:scale-95 ${
                       lang === "bn" ? "font-bn" : ""
                     }`}
                   >

@@ -10,8 +10,11 @@ import {
   ChevronDown,
   ChevronUp,
   ArrowRight,
+  FileText,
+  Download,
+  MessageCircle,
 } from "lucide-react";
-import { FEATURED_COURSE } from "@/data/siteData";
+import { BRAND, FEATURED_COURSE } from "@/data/siteData";
 import { useLanguage } from "@/context/LanguageContext";
 import { UI_COPY } from "@/data/translations";
 import { Reveal } from "./Reveal";
@@ -219,6 +222,103 @@ export function FeaturedCourseSection({ onEnroll }: FeaturedCourseSectionProps) 
                 </div>
               </div>
             )}
+
+            <div className="border-t border-slate-200 bg-slate-50/60 p-6 sm:p-10">
+              <div className="mb-6">
+                <h4
+                  className={`text-xl font-bold text-[#111827] ${
+                    lang === "bn" ? "font-bn" : ""
+                  }`}
+                >
+                  {t.resourcesHeading}
+                </h4>
+                <p
+                  className={`mt-1 text-sm text-slate-600 ${
+                    lang === "bn" ? "font-bn" : ""
+                  }`}
+                >
+                  {t.resourcesSub}
+                </p>
+              </div>
+
+              <div className="grid gap-6 lg:grid-cols-2">
+                <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+                  <h5
+                    className={`mb-4 text-base font-bold text-[#111827] ${
+                      lang === "bn" ? "font-bn" : ""
+                    }`}
+                  >
+                    {t.videoHeading}
+                  </h5>
+                  <div className="aspect-video overflow-hidden rounded-xl bg-[#111827]">
+                    <video
+                      src="/videos/course-offer-enhanced.mp4"
+                      controls
+                      preload="metadata"
+                      playsInline
+                      aria-label={t.videoHeading}
+                      className="h-full w-full object-contain"
+                    >
+                      {t.videoHeading}
+                    </video>
+                  </div>
+                </section>
+
+                <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+                  <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+                    <h5
+                      className={`flex items-center gap-2 text-base font-bold text-[#111827] ${
+                        lang === "bn" ? "font-bn" : ""
+                      }`}
+                    >
+                      <FileText className="h-5 w-5 shrink-0 text-[#0284C7]" />
+                      {t.planHeading}
+                    </h5>
+                    <a
+                      href="/course/one-week-claude-gemini-ai-course-plan.pdf"
+                      download
+                      className={`inline-flex items-center gap-2 rounded-lg bg-[#0284C7] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0369A1] ${
+                        lang === "bn" ? "font-bn" : ""
+                      }`}
+                    >
+                      {t.downloadPlan}
+                      <Download className="h-4 w-4" />
+                    </a>
+                  </div>
+                  <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-amber-200 bg-amber-50 p-4">
+                    <div>
+                      <span
+                        className={`inline-flex rounded-full bg-amber-200 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-amber-900 ${
+                          lang === "bn" ? "font-bn" : ""
+                        }`}
+                      >
+                        {t.offerLabel}
+                      </span>
+                      <p
+                        className={`mt-2 text-lg font-extrabold text-[#111827] ${
+                          lang === "bn" ? "font-bn" : ""
+                        }`}
+                      >
+                        {t.offerPrice}
+                      </p>
+                    </div>
+                    <a
+                      href={`https://wa.me/${BRAND.whatsappNumber}?text=${encodeURIComponent(
+                        `Hi NotunSkill! I want to enroll in ${t.planHeading} (${t.offerPrice}).`
+                      )}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center gap-2 rounded-lg bg-[#FACC15] px-4 py-2.5 text-sm font-bold text-[#111827] transition-colors hover:bg-[#EAB308] ${
+                        lang === "bn" ? "font-bn" : ""
+                      }`}
+                    >
+                      {t.enrollNow}
+                      <MessageCircle className="h-4 w-4" />
+                    </a>
+                  </div>
+                </section>
+              </div>
+            </div>
           </div>
         </Reveal>
       </div>

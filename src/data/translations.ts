@@ -46,6 +46,14 @@ export const UI_COPY: Record<
       detailsHeading: string;
       detailsSub: string;
       enrollBatch: string;
+      resourcesHeading: string;
+      resourcesSub: string;
+      videoHeading: string;
+      planHeading: string;
+      offerLabel: string;
+      offerPrice: string;
+      downloadPlan: string;
+      enrollNow: string;
       features: string[];
       curriculum: { week: string; title: string; topics: string[] }[];
     };
@@ -207,6 +215,15 @@ export const UI_COPY: Record<
       detailsSub:
         "4 structured modules taking you from AI basics to publishing real YouTube & Instagram content.",
       enrollBatch: "Enroll in Batch 01",
+      resourcesHeading: "Course Preview & Study Plan",
+      resourcesSub:
+        "Watch the course video and download the complete 7-day learning plan.",
+      videoHeading: "Course Preview Video",
+      planHeading: "1:1 Claude & Gemini AI Video Course Plan",
+      offerLabel: "Special Offer",
+      offerPrice: "Tk 500",
+      downloadPlan: "Download PDF",
+      enrollNow: "Enroll via WhatsApp",
       features: [
         "AI Fundamentals",
         "ChatGPT, Claude and Gemini",
@@ -591,6 +608,15 @@ export const UI_COPY: Record<
       detailsSub:
         "৪টি সাজানো মডিউলে AI বেসিক থেকে শুরু করে রিয়েল YouTube ও Instagram কনটেন্ট পাবলিশ করা শিখবেন।",
       enrollBatch: "ব্যাচ ০১-এ ভর্তি হোন",
+      resourcesHeading: "কোর্স প্রিভিউ ও স্টাডি প্ল্যান",
+      resourcesSub:
+        "কোর্সের ভিডিও দেখুন এবং ৭ দিনের সম্পূর্ণ শেখার পরিকল্পনাটি ডাউনলোড করুন।",
+      videoHeading: "কোর্স পরিচিতি ভিডিও",
+      planHeading: "১:১ Claude ও Gemini AI ভিডিও কোর্স প্ল্যান",
+      offerLabel: "বিশেষ অফার",
+      offerPrice: "৫০০ টাকা",
+      downloadPlan: "PDF ডাউনলোড",
+      enrollNow: "WhatsApp-এ ভর্তি হোন",
       features: [
         "AI ফান্ডামেন্টালস",
         "ChatGPT, Claude এবং Gemini",
